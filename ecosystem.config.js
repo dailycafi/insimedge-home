@@ -2,6 +2,7 @@ module.exports = {
   apps: [
     {
       name: "insimedge-web",
+      cwd: __dirname,
       script: "npm",
       args: "run start",
       env: {

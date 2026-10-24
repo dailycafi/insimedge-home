@@ -1,211 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Insimedge Metabolomics</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div class="background-noise"></div>
-    <header class="hero" id="top">
-      <nav class="nav">
-        <img
-          class="logo"
-          src="./logo/Logo-horisontal-basic.svg"
-          alt="Insimedge"
-        />
-        <div class="nav-links">
-          <a href="#platform">分析平台</a>
-          <a href="#systems">工作流程</a>
-          <a href="#signals">质量控制</a>
-          <a href="#contact">联络</a>
-        </div>
-        <button class="ghost-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">联系技术支持</button>
-      </nav>
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Metabolomics Analysis Platform</p>
-          <h1>计算生物学与药物研发一体化平台</h1>
-          <p class="lede">
-            整合高通量数据处理、PK/PD 药物建模、临床试验设计算法与代谢网络模拟，
-            提供从药物发现到临床验证的全链路计算支持。
-          </p>
-          <div class="hero-cta">
-            <button class="solid-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">联系我们</button>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="orb">
-            <div class="orb-core"></div>
-            <div class="orb-ring ring-a"></div>
-            <div class="orb-ring ring-b"></div>
-          </div>
-          <div class="hero-stats">
-            <div class="stat-card reveal" data-delay="100">
-              <p class="label">数据引擎</p>
-              <p class="value">Data Engine</p>
-              <p class="hint">AI 驱动的高保真数据清洗与标注</p>
-            </div>
-            <div class="stat-card reveal" data-delay="200">
-              <p class="label">模型构建</p>
-              <p class="value">PK/PD & QSP</p>
-              <p class="hint">药代动力学与定量药理建模</p>
-            </div>
-            <div class="stat-card reveal" data-delay="300">
-              <p class="label">临床试验</p>
-              <p class="value">Trial Simulation</p>
-              <p class="hint">自适应设计与受试者分层</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <section class="section capabilities" id="platform">
-        <div class="section-heading">
-          <p class="eyebrow">Core Modules</p>
-          <h2>数据整合 × 算法引擎 × 机制验证</h2>
-          <p>
-            基于标准化的代谢组学数据处理管线，
-            提供可重复的数据清洗、统计建模与生物学意义解读功能。
-          </p>
-        </div>
-        <div class="capability-grid">
-          <article class="capability-card reveal">
-            <div class="card-badge">01</div>
-            <h3>Biomedical Data Engine</h3>
-            <p>
-              生物医学数据引擎，将自动化管线与专家在环（Human-in-the-loop）验证结合，产出 Ground Truth 级的高质量数据。
-            </p>
-            <ul>
-              <li>RLHF 驱动的数据清洗与异常检测</li>
-              <li>基于领域知识图谱的自动标注（Auto-Labeling）</li>
-            </ul>
-          </article>
-          <article class="capability-card reveal" data-delay="100">
-            <div class="card-badge">02</div>
-            <h3>PK/PD Modeling</h3>
-            <p>
-              药代动力学与药效学建模，定量描述药物在体内的处置过程与效应关系。
-            </p>
-            <ul>
-              <li>非房室模型（NCA）与群体药代动力学（PopPK）</li>
-              <li>剂量-暴露-效应关系的定量分析</li>
-            </ul>
-          </article>
-          <article class="capability-card reveal" data-delay="200">
-            <div class="card-badge">03</div>
-            <h3>Clinical Trial Algorithms</h3>
-            <p>
-              临床试验算法支持，优化试验设计与患者入组策略，降低研发风险。
-            </p>
-            <ul>
-              <li>贝叶斯自适应试验设计模拟</li>
-              <li>基于生物标志物的患者分层算法</li>
-            </ul>
-          </article>
-          <article class="capability-card reveal" data-delay="300">
-            <div class="card-badge">04</div>
-            <h3>Metabolic Modeling</h3>
-            <p>
-              代谢相关模型构建，解析代谢网络通量与关键调控节点。
-            </p>
-            <ul>
-              <li>基因组尺度代谢网络模型（GEMs）</li>
-              <li>代谢流分析（MFA）与通量平衡分析（FBA）</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="section pipeline" id="systems">
-        <div class="section-heading">
-          <p class="eyebrow">Integrated Workflow</p>
-          <h2>研发全流程支持</h2>
-        </div>
-        <div class="pipeline-steps">
-          <div class="step reveal">
-            <p class="step-title">Data Integration</p>
-            <p class="step-desc">
-              整合临床前实验数据与临床数据，进行标准化处理与特征工程。
-            </p>
-          </div>
-          <div class="step reveal" data-delay="150">
-            <p class="step-title">Translational Modeling</p>
-            <p class="step-desc">
-              构建 PK/PD 与代谢模型，实现从动物模型到人体药效的转化推演。
-            </p>
-          </div>
-          <div class="step reveal" data-delay="300">
-            <p class="step-title">Trial Simulation</p>
-            <p class="step-desc">
-              模拟临床试验场景，评估不同给药方案与入组标准对终点指标的影响。
-            </p>
-          </div>
-          <div class="step reveal" data-delay="450">
-            <p class="step-title">Decision Support</p>
-            <p class="step-desc">
-              输出优化的临床试验方案与风险评估报告，辅助关键决策（Go/No-Go）。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section signals" id="signals">
-        <div class="section-heading">
-          <p class="eyebrow">Technical Highlights</p>
-          <h2>核心技术优势</h2>
-          <p>基于机理模型与数据驱动算法，提供可解释、可追溯的计算解决方案。</p>
-        </div>
-        <div class="signals-grid">
-          <div class="signal-card reveal">
-            <p class="signal-label">转化预测能力</p>
-            <p class="signal-value">高置信度推演</p>
-            <p class="signal-hint">从临床前数据准确预测人体药代动力学特征 (PK/PD)</p>
-          </div>
-          <div class="signal-card reveal" data-delay="150">
-            <p class="signal-label">试验设计优化</p>
-            <p class="signal-value">风险量化评估</p>
-            <p class="signal-hint">通过虚拟临床试验模拟优化样本量与入组标准</p>
-          </div>
-          <div class="signal-card reveal" data-delay="300">
-            <p class="signal-label">代谢机制解析</p>
-            <p class="signal-value">系统性网络分析</p>
-            <p class="signal-hint">基于通量平衡分析揭示药物作用的代谢机理</p>
-          </div>
-        </div>
-      </section>
-
-    </main>
-
-    <footer class="footer" id="contact">
-      <div class="footer-content">
-        <div class="footer-brand">
-          <img
-            class="logo"
-            src="./logo/Logo-horisontal-basic.svg"
-            alt="Insimedge"
-          />
-          <p>
-            专注于代谢组学数据挖掘与机制解析的计算平台
-          </p>
-        </div>
-        <div class="footer-contact">
-          <p class="footer-label">联系我们</p>
-          <p>fwen@insimedge.com</p>
-          <p>+86 13621654650</p>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2025 Insimedge. All rights reserved.</p>
-        <p>
-          <a href="https://beian.miit.gov.cn/" target="_blank">沪ICP备20020764号-1</a>
-        </p>
-      </div>
-    </footer>
-
-    <script type="module" src="./app.js"></script>
-  </body>
-</html>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="BRIDGES 是悉像 Insimedge 的产品系列，连接临床事实、真实世界研究、数据分析、质谱分析与证据研判。"><meta name="theme-color" content="#241a55"><title>BRIDGES · 悉像产品系列</title><link rel="icon" href="/brand/bridges.svg" type="image/svg+xml"><link rel="stylesheet" href="/bridges.css"></head>
+<body>
+<a class="skip" href="#products">跳至产品列表</a>
+<header class="header"><a class="wordmark" href="#top" aria-label="BRIDGES 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26V15C4 3 28 3 28 15v11M12 26V16c0-5 8-5 8 0v10" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="28" cy="5" r="2.5" fill="currentColor"/></svg>BRIDGES<span>by Insimedge</span></a><nav aria-label="主导航" id="navigation"><a href="#products">产品与联动</a><a href="#principles">共同基础</a><a class="contact-link" href="mailto:fwen@insimedge.com">联系悉像 <span aria-hidden="true">↗</span></a></nav><button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="打开导航">☰</button></header>
+<main id="top">
+<section class="hero"><div class="hero-copy"><p class="eyebrow"><span></span> CONNECTING EVIDENCE</p><h1>让每一步研究，<br>都有据可循<span class="period">。</span></h1><p class="hero-description">从临床事实到样本与分析，从研究验证到证据研判。<br class="desktop-break">BRIDGES 将各环节连接起来，让信息有来源，让结果可追溯。</p><a class="primary" href="#products">探索产品与联动 <span aria-hidden="true">↘</span></a><div class="hero-meta"><span>8 个产品</span><i></i><span>一条贯通的证据链</span></div></div></section>
+<div class="intro-strip"><span>临床事实</span><b>→</b><span>研究设计</span><b>→</b><span>数据分析</span><b>→</b><span>检测分析</span><b>→</b><span>证据研判</span></div>
+<section class="connected section" id="products"><span id="connected" class="section-anchor" aria-hidden="true"></span><div class="section-heading"><div><p class="eyebrow">01 / PRODUCTS & CONNECTIONS</p><h2>八个产品，一条证据链。</h2></div><p>沿着数据与产物的流转，了解每个产品。<br>点击节点，查看职责与上下游关系。</p></div><div class="relationship-map">
+<div class="simulation-lane"><button class="map-node compact" data-product="3"><img src="/brand/descartes-world.png" alt=""><span><b>华胥</b><small>Descartes</small></span></button><div class="simulation-edge"><span>合成病历、模拟数据与测试环境</span><b aria-hidden="true">→</b></div><div class="simulation-targets"><button data-product="5">辨章</button><span> / </span><button data-product="1">循真</button></div><span class="map-note">用于流程测试</span></div>
+<div class="main-route" aria-label="临床事实到检测分析的流转">
+<button class="map-node" data-product="5"><img src="/brand/eusebius-flow.png" alt=""><b>辨章</b><small>Eusebius</small><span>数据抽取核对与组织</span></button>
+<div class="map-edge"><span>核对后的临床事实</span><b aria-hidden="true">→</b></div>
+<button class="map-node" data-product="1"><img src="/brand/revera-rws.png" alt=""><b>循真</b><small>Revera</small><span>研究人群与验证假设</span></button>
+<div class="map-edge"><span>验证与检测需求</span><b aria-hidden="true">→</b></div>
+<button class="map-node" data-product="2"><img src="/brand/ionvelis-mark-refined.svg" alt=""><b>谱澈</b><small>Ionvelis</small><span>检测处理、质控与分析</span></button>
+<div class="map-edge"><span>经授权的结果与能力</span><b aria-hidden="true">→</b></div>
+<button class="map-node" data-product="6"><img src="/brand/stoa-colonnade.png" alt=""><b>门户</b><small>对外入口</small><span>训练环境、API 与在线结果</span></button>
+</div>
+<div class="result-loop"><p><button data-product="6">门户</button><span> → 外部使用者</span><span>：训练环境、API 与在线结果面向外部使用者</span></p><div class="sample-receipt"><button data-product="2">谱澈</button><span> → </span><button data-product="6">门户</button><span>：经授权的分析结果供在线服务使用</span></div></div>
+<div class="evidence-lane"><button class="map-node compact" data-product="1"><img src="/brand/revera-rws.png" alt=""><span><b>循真</b><small>Revera</small></span></button><div class="map-edge planned-edge"><span>经审批、去标识化的证据包与汇总文件</span><b aria-hidden="true">⇢</b></div><button class="map-node compact" data-product="4"><img src="/brand/graham-flow.png" alt=""><span><b>Graham</b><small>白圭 · 规划中</small></span></button><p class="map-note">用于证据研判与项目评估</p></div>
+<div class="evidence-lane pipeline-lane"><button class="map-node compact" data-product="1"><img src="/brand/revera-rws.png" alt=""><span><b>循真</b><small>Revera</small></span></button><div class="map-edge"><span>研究结果与证据</span><b aria-hidden="true">→</b></div><button class="map-node compact" data-product="7"><img src="/brand/bridges.svg" alt=""><span><b>若存</b><small>Hydro</small></span></button><p class="map-note">用于转化管线管理：按管线组织技术能力、申报、医院合作、市场与证据</p></div>
+<div class="base-lane"><button data-product="0"><img src="/brand/base-fresh.png" alt="" style="width:48px;height:48px;object-fit:contain;flex-shrink:0"><strong>Base</strong><span>底座 · 9 个模块</span><b aria-hidden="true">↗</b></button><div><span class="foundation-rule" aria-hidden="true"></span><p>九个公共模块：共同规则、认证、交换与数据隐私能力</p></div></div>
+<div class="base-test-loop"><button data-product="0">Base</button><span> → 公共能力 → </span><button data-product="3">华胥</button><span> → 带真值的测试验证 → </span><button data-product="0">Base</button></div><p class="map-caption">箭头表示产品职责之间的信息流转示意，具体接口按实现确认。Graham 的证据包衔接处于规划阶段。点击产品查看职责、输入、产出与上下游关系。</p>
+</div></section>
+<section class="principles section" id="principles"><p class="eyebrow">02 / A SHARED FOUNDATION</p><div class="principles-heading"><h2>连接有依据。<br>研究有来路。</h2><p>用一致的数据契约连接产品，<br>用来源、版本与记录支撑每一次引用。</p></div><div class="principle-grid"><article><span>01</span><h3>来源可追溯</h3><p>保留原始材料、样本编号和结果来源，让证据链上的对象有据可查。</p></article><article><span>02</span><h3>过程可核对</h3><p>通过变更记录、稽查轨迹和结果包清单，核对环节之间的衔接。</p></article><article><span>03</span><h3>结果可复核</h3><p>记录分析参数、软件版本与数据版本，为复核和重复分析提供依据。</p></article></div></section>
+<section class="closing"><p class="eyebrow">BUILD YOUR EVIDENCE CHAIN</p><h2>从你的研究环节开始。</h2><p>了解产品适用场景，讨论部署与联动需求。</p><a class="primary" href="mailto:fwen@insimedge.com">联系悉像 <span aria-hidden="true">↗</span></a></section>
+</main><footer><a class="wordmark" href="#top">BRIDGES<span>by Insimedge</span></a><p>悉像 · 连接数据、研究与证据</p><a href="/brand-vi/index.html">品牌与 VI ↗</a><a href="mailto:fwen@insimedge.com">fwen@insimedge.com ↗</a><span>© <span id="year"></span> Insimedge</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">沪ICP备20020764号-1</a></footer>
+<dialog id="product-dialog" aria-labelledby="detail-title"><button class="close" aria-label="关闭产品详情">×</button><div id="detail-content"></div><a class="detail-contact" href="mailto:fwen@insimedge.com">咨询这个产品 ↗</a></dialog><script type="module" src="/app.js"></script>
+</body></html>
