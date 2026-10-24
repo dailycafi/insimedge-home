@@ -1,11 +1,22 @@
-node_modules
+# 依赖与构建产物
+node_modules/
+dist/
+dist-ssr/
+
+# 本机临时产物与验证记录
+output/
+.playwright-cli/
 .DS_Store
-dist
-dist-ssr
 *.local
 .npmrc
 .yarnrc
-package-lock.json
+
+# 只保留 npm 的 package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
+# 品牌资料：发布包、第三方工具与字体不入库（见 README）
+branding/**/archive/releases/*.zip
+branding/**/*.zip
+branding/30 Tools/
+branding/20 Element_Download/06. Typography/

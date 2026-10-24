@@ -1,0 +1,17 @@
+{
+  "tool": "built-in imagegen",
+  "prompts": [
+    [
+      "stoa-colonnade",
+      "Use case: logo-brand. Create one polished modern abstract emblem for Stoa, a public-facing research software service offering training environments, APIs and Biobank results access. Meaning: ancient open colonnade reinterpreted as an inviting shared service passage. Three elegant curved vertical supports and a continuous sweeping canopy form an open perspective corridor with clear negative space; subtly suggest an S through flowing spatial rhythm, no literal letter required. Distinct memorable compact silhouette. Refined mathematical ribbon curves, moderate slender weight, balanced professional premium software identity. Violet #4038FF and lavender #7770FF, restrained smooth color transition. Flat vector-like finish, crisp contours, generous whitespace, centered square, genuine transparent background. No text, no pillars drawn realistically, no Greek temple pediment, no icon of cloud/network, no shadow, no glow, no tiny ornaments. Design one coherent emblem, not an illustration."
+    ],
+    [
+      "ionvelis-spectrum",
+      "Use case: logo-brand. Design one refined modern emblem for Ionvelis, merged mass spectrometry, metabolomics, quality control and analytical platform. Three smooth spectral peaks of unequal height rise from a shared continuous mathematical signal curve, then resolve into one clean analytical trajectory. Peaks should be sculpted elegant tapered curved ribbons rather than bar chart rectangles. Clear signal-and-analysis meaning, compact memorable silhouette, intentional negative space, moderate slender curves. Premium scientific software identity, violet #4038FF and lavender #7770FF restrained transition, flat vector-like crisp finish. Centered square transparent background. No letters, no text, no dots, no axes or tick marks, no atom, no glow, no shadows, no extraneous swooshes. A sophisticated single emblem readable small."
+    ],
+    [
+      "descartes-world",
+      "Use case: logo-brand. Create one modern abstract logo for Descartes, virtual hospital world simulation software. Meaning combines Cartesian analytic geometry with a generated virtual world. A concise pair of orthogonal coordinate directions becomes a softly curved spatial frame; inside, two elegant parametric curves define an airy curved surface receding into depth, conveying a mathematically constructed world. Subtle D silhouette allowed. Perspective spatial sense achieved solely through 3 or 4 beautifully controlled ribbon curves and negative space. Compact, refined, moderate slender line weight, same premium scientific software family. Violet #4038FF and lavender #7770FF restrained transition, flat vector-like clean contours. One centered emblem, transparent background. No text, no ticks, no dense wireframe, no globe meridians, no planet rings, no buildings, no headset, no cubes, no glow or shadows."
+    ]
+  ]
+}

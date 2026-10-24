@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>谱澈 Ionvelis</title>
+  <defs>
+    <linearGradient id="ionvelis-signal" x1="18" y1="54" x2="45" y2="9" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4038FF"/>
+      <stop offset="1" stop-color="#8072FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 43V33M30 42V16M44 32V24" stroke="url(#ionvelis-signal)" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M12 52C30 52 46 41 52 23" stroke="url(#ionvelis-signal)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="54" cy="13" r="3.5" fill="#8072FF"/>
+</svg>

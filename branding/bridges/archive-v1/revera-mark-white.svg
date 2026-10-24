@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Tervia</title>
+  <defs>
+    <linearGradient id="tervia-g" x1="10" y1="54" x2="50" y2="14" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="tervia-road">
+      <rect width="64" height="64" fill="#fff"/>
+      <path d="M6 46C18 47 22 38 29 34S41 29 48 18" stroke="#000" stroke-width="5.5" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <circle cx="30" cy="34" r="22" fill="url(#tervia-g)" mask="url(#tervia-road)"/>
+  <circle cx="53.5" cy="11.5" r="4" fill="#FFFFFF"/>
+</svg>

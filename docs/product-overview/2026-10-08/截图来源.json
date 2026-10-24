@@ -1,0 +1,50 @@
+[
+  {
+    "file": "01-base-login.png",
+    "source": "/tmp/tj-pass-login-final.png",
+    "sha256": "eda506111c127da0d63fc222621b3f36a860799e544dff4a08db2f7900debd12",
+    "use": "历史开发或演练界面，按原图保留"
+  },
+  {
+    "file": "02-base-access.png",
+    "source": "/tmp/tj-pass-admin-access.png",
+    "sha256": "06f3b7fb0c263bbbd9f63c88768ddc022bf120f655bb317ebe17e9d55ec5fd5a",
+    "use": "历史开发或演练界面，按原图保留"
+  },
+  {
+    "file": "03-revera-omop.png",
+    "source": "/Users/cafi/Workspace/BRIDGES/output/playwright/r94-pages/revera--omop-1440.png",
+    "sha256": "e577ac40e980854942db9c1ebfe56eeb25a481b4cb3569ce677eed62b329ba13",
+    "use": "历史开发或演练界面，按原图保留"
+  },
+  {
+    "file": "04-revera-flow.png",
+    "source": "/Users/cafi/Workspace/BRIDGES/output/playwright/r94-pages/revera-page--tower-1440.png",
+    "sha256": "4f4038675ed42ff2d94af1c5edc68a166102dd8fdae35cec351a583c7a3d1b31",
+    "use": "历史开发或演练界面，按原图保留"
+  },
+  {
+    "file": "05-ionvelis-results.png",
+    "source": "/Users/cafi/Workspace/BRIDGES/output/playwright/ionvelis-results.png",
+    "sha256": "b8f4278a6bcf2c32af2802d96c163b6f8ed5e76fa69c80cd09a1ef25266879c9",
+    "use": "历史开发或演练界面，按原图保留"
+  },
+  {
+    "file": "06-descartes-tests.png",
+    "source": "/Users/cafi/Workspace/BRIDGES/output/playwright/r94-pages/descartes----tests-1440.png",
+    "sha256": "b7143d359ad3a83ced8a31f0af8baa8bb6e3d8aaedbcb09622490999f7a2ca2b",
+    "use": "历史开发或演练界面，按原图保留"
+  },
+  {
+    "file": "07-eusebius-review.png",
+    "source": "/Users/cafi/Workspace/BRIDGES/output/playwright/eusebius-review.png",
+    "sha256": "ba4f698322c7ba867952318ae31a7655c7b873ef3d15d4c29a7a5932a729ee5e",
+    "use": "历史开发或演练界面，按原图保留"
+  },
+  {
+    "file": "08-sequi-samples.png",
+    "source": "/Users/cafi/Workspace/BRIDGES/output/playwright/sequi-redesign/sequi-samples.png",
+    "sha256": "9c00d4e1a0f56bf2f1722d0bb98e8cf06d229eaa322bc81ce9366fbb5febb70c",
+    "use": "历史开发或演练界面，按原图保留"
+  }
+]

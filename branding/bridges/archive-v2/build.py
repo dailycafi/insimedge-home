@@ -1,0 +1,48 @@
+from pathlib import Path
+import shutil
+import xml.etree.ElementTree as ET
+P=Path(__file__).parent
+root=P.parent.parent
+for name,src in [('ionvelis','ionvelis/frontend/public/brand/ionvelis-mark.svg')]:
+    shutil.copyfile(root/src,P/f'{name}-mark.svg')
+shapes={
+'revera': '<path d="M46 20A20 20 0 1 0 47 44" stroke="url(#g)" stroke-width="6.5" stroke-linecap="round"/><path d="M13 47C24 45 30 36 34 30S41 20 45 17" stroke="#4038FF" stroke-width="4" stroke-linecap="round"/><circle cx="54" cy="13" r="3.5" fill="#7770FF"/>',
+'descartes': '<path d="M16 16V49h13c13 0 22-7 22-17S42 15 29 15" stroke="url(#g)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 34h16" stroke="#4038FF" stroke-width="4" stroke-linecap="round"/><circle cx="54" cy="13" r="3.5" fill="#7770FF"/>',
+'graham': '<path d="M46 20A20 20 0 1 0 49 42V33H36" stroke="url(#g)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="54" cy="13" r="3.5" fill="#7770FF"/>',
+'eusebius': '<path d="M43 16H17v33h26" stroke="url(#g)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 32h20" stroke="#4038FF" stroke-width="4" stroke-linecap="round"/><circle cx="54" cy="13" r="3.5" fill="#7770FF"/>',
+'sequi': '<path d="M44 19C35 12 17 14 17 25c0 10 30 5 30 16 0 11-19 14-30 6" stroke="url(#g)" stroke-width="6.5" stroke-linecap="round"/><circle cx="54" cy="13" r="3.5" fill="#7770FF"/>'}
+
+for name,shape in shapes.items():
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><title>{name}</title><defs><linearGradient id="g" x1="12" y1="52" x2="50" y2="12" gradientUnits="userSpaceOnUse"><stop stop-color="#4038FF"/><stop offset="1" stop-color="#7770FF"/></linearGradient></defs>{shape}</svg>'
+    (P/f'{name}-mark.svg').write_text(svg+'\n')
+for file in list(P.glob('*-mark.svg')):
+    svg=file.read_text()
+    mono=svg.replace('#4038FF','#FFFFFF').replace('#7770FF','#FFFFFF').replace('#5C54FF','#FFFFFF')
+    (P/(file.stem+'-white.svg')).write_text(mono)
+    black=svg.replace('#4038FF','#18182B').replace('#7770FF','#18182B').replace('#5C54FF','#18182B')
+    (P/(file.stem+'-mono.svg')).write_text(black)
+    inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
+    (P/(file.stem.replace('-mark','-app-icon')+'.svg')).write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" rx="20" fill="#F0EEFF"/><g fill="none" transform="translate(8 8)">'+inner+'</g></svg>\n')
+products=[('revera','Revera','循真','开放圆环与路径 · 循证研究'),('ionvelis','Ionvelis','谱澈','保留现有图形 · 质谱分析'),('descartes','Descartes','华胥','D 与坐标基线 · 模拟空间'),('graham','Graham','投研工具','开放 G · 价值研判'),('eusebius','Eusebius','辨章','E 与三层篇章 · 事实编排'),('sequi','Sequi','溯微','S 与连续路径 · 来源追溯')]
+cards=''
+for slug,en,zh,note in products:
+    cards+=f'<article><div class="large"><img src="{slug}-mark.svg" alt="{en} logo"></div><h2>{en}<span>{zh}</span></h2><p>{note}</p><div class="variants"><img src="{slug}-mark.svg"><img src="{slug}-mark-mono.svg"><span class="dark"><img src="{slug}-mark-white.svg"></span><img src="{slug}-app-icon.svg"></div><div class="sizes">'+''.join(f'<img style="width:{s}px;height:{s}px" src="{slug}-mark.svg">' for s in [16,24,32,48])+'</div></article>'
+(P/'index.html').write_text('''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BRIDGES 产品标识</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f7fb;color:#242438;font-family:Arial,"PingFang SC",sans-serif;padding:56px 6vw}header{margin-bottom:36px}h1{font-size:38px;letter-spacing:-1px;margin:10px 0}header p{color:#75758c}.eyebrow{font-size:12px;letter-spacing:4px;color:#4038ff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}article{background:white;border:1px solid #e9e8f2;border-radius:20px;padding:28px}.large{height:128px;display:flex;align-items:center}.large img{width:100px;height:100px}h2{font-size:23px;margin:20px 0 8px}h2 span{font-size:14px;font-weight:400;color:#75758c;margin-left:12px}p{font-size:13px;color:#75758c}.variants{display:flex;gap:20px;align-items:center;margin-top:26px}.variants img{width:36px;height:36px}.dark{background:#242438;padding:6px;border-radius:10px}.sizes{display:flex;gap:18px;align-items:center;border-top:1px solid #efeff5;margin-top:22px;padding-top:20px}footer{margin-top:32px;padding:28px;border:1px solid #e9e8f2;border-radius:20px;background:white}footer img{width:48px;vertical-align:middle;margin:12px 16px 12px 0}footer span{margin-right:36px;font-size:14px}@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.grid{grid-template-columns:1fr}}</style><header><div class="eyebrow">INSIMEDGE / BRIDGES</div><h1>产品标识</h1><p>统一紫色几何语言 · 彩色 / 单色 / 深色背景 / 应用图标 · 16–48 px 尺寸检查</p></header><main class="grid">'''+cards+'''</main></html>''')
+for f in P.glob('*.svg'): ET.parse(f)
+print(f'Validated {len(list(P.glob("*.svg")))} SVG files; preview: {P/"index.html"}')
+
+# A square review sheet renders consistently in Quick Look.
+import re
+sheet=['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900"><rect width="900" height="900" fill="#F7F7FB"/><text x="40" y="60" font-family="Arial" font-size="22" fill="#242438">INSIMEDGE / BRIDGES — refined marks</text>']
+for i,(slug,en,zh,note) in enumerate(products):
+    x=30+(i%3)*290; y=100+(i//3)*360
+    svg=(P/f'{slug}-mark.svg').read_text()
+    inner=svg[svg.index('>')+1:svg.rindex('</svg>')]
+    inner=re.sub(r'id="([^"]+)"',lambda m:f'id="{slug}-{m[1]}"',inner)
+    inner=re.sub(r'url\(#([^\)]+)\)',lambda m:f'url(#{slug}-{m[1]})',inner)
+    sheet.append(f'<rect x="{x}" y="{y}" width="260" height="330" rx="18" fill="white"/><g fill="none" transform="translate({x+66} {y+42}) scale(2)">{inner}</g><text x="{x+130}" y="{y+230}" text-anchor="middle" font-family="Arial" font-size="22" fill="#242438">{en}</text>')
+    for j,size in enumerate([16,24,32,48]):
+        unique=inner.replace(slug+'-',slug+f'-small{j}-')
+        sheet.append(f'<g fill="none" transform="translate({x+38+j*52} {y+264}) scale({size/64})">{unique}</g>')
+sheet.append('</svg>')
+(P/'overview.svg').write_text(''.join(sheet))
