@@ -4,7 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "vite",
+    "data": "node scripts/build-data.mjs",
+    "check": "node scripts/check.mjs && node scripts/build-data.mjs --check",
+    "check:external": "node scripts/check.mjs --external",
     "build": "vite build",
+    "verify": "npm run check && npm run build && node scripts/check-dist.mjs",
     "preview": "vite preview",
     "start": "serve dist -l 3000"
   },
