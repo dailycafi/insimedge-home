@@ -1,8 +1,8 @@
 # BRIDGES 官网
 
-悉像 Insimedge 产品系列官网。页面展示八个产品：Base（底座）、Revera（循真）、Ionvelis（谱澈）、Descartes（华胥）、Graham（白圭）、Eusebius（辨章）、Hydro（若存）与门户。溯微 Sequi 的分析职责已并入谱澈，页面上不再单列。
+悉像 Insimedge 产品系列官网。页面展示 THE BRIDGES 十个产品：经纶 Tagent、若存 Hydro、兰台 Exedra、星枢 Base、循真 Revera、谱澈 Ionvelis、华胥 Descartes、白圭 Graham、辨章 Eusebius、溯微 Sequi。溯微管理样本、监管链及实验方案与记录，谱澈是生物医学数据计算分析平台，两者分别列出。
 
-页面以一张可点击的关系图统一展示产品与联动：点击节点打开详情，详情包含职责、输入、产出、上下游关系与适用团队；页面另有共同基础说明与邮件联系入口。Graham 与门户标注为规划中。
+页面以一张可点击的关系图统一展示产品与联动：点击节点打开详情，详情包含职责、输入、产出、上下游关系与适用团队；页面另有共同基础说明与邮件联系入口。关系图中实线箭头表示代码中已有接口的流转，虚线箭头（`planned-edge`）表示规划中或尚未接通的衔接；2026-12-10 按代码核对后，循真到白圭、循真到若存、兰台到谱澈为虚线。兰台按 0.2.0 的已建与未建范围说明，白圭按第一版的完成情况说明。`app.js` 中 `products` 与 `exchanges` 按 THE BRIDGES 字母顺序排列，`index.html` 的 `data-product` 为该顺序的下标。
 
 ## 开发与构建
 
@@ -34,14 +34,15 @@ pm2 start ecosystem.config.js
 
 | 产品 | 图片 |
 |---|---|
-| Base 底座 | `base-fresh.png` |
+| Base 星枢 | `base-fresh.png` |
 | Revera 循真 | `revera-rws.png` |
 | Ionvelis 谱澈 | `ionvelis-mark-refined.svg` |
 | Descartes 华胥 | `descartes-world.png` |
 | Graham 白圭 | `graham-flow.png` |
 | Eusebius 辨章 | `eusebius-flow.png` |
-| 门户 | `stoa-colonnade.png` |
-| Hydro 若存 | 暂用通用标识 `bridges.svg`，待出专属图形 |
+| Sequi 溯微 | `sequi-flow-v2.png` |
+| Exedra 兰台 | `stoa-colonnade.png`（沿用原门户图稿，文件名未改） |
+| Hydro 若存、Tagent 经纶 | 暂用通用标识 `bridges.svg`，待出专属图形 |
 
 `public/brand/` 中其余 `*-concept.png`、`*-modern.png`、`*-structured.png` 等为历次图稿，页面不再引用；图稿总览见 `/brand-concepts.html`、`/brand-modern.html`、`/brand-structured.html`，Base 方案对照见 `/base-options.html`、`/base-modular.html`、`/base-fresh.html`。
 
@@ -61,6 +62,8 @@ Base 详情展示九个模块：契约、身份与认证、动作稽查与签名
 ## 验证
 
 2026-10-04：Vite 构建通过；Playwright 验证各产品详情打开与 Escape 关闭、移动导航展开与关闭、390 px 布局无水平溢出、产品图片加载成功、控制台无错误。截图为本机归档，不入库。
+
+2026-12-10：十个产品上线后，Vite 构建通过；Playwright 在 1440、900、390 px 下验证 23 个节点均能打开对应产品详情、无水平溢出、图片加载成功、控制台无错误。
 
 正文字号：主要正文 16–18 px，流转说明 14–15 px，产品名称 22 px；手机使用同样的阅读下限并调整布局。
 
